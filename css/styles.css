@@ -1,0 +1,28 @@
+body{
+    background-color: green;
+    width: 100%;
+    height: auto;
+}
+.container{
+    background-color: #008080;
+    height: auto;
+    width: 1024px;
+}
+#output{
+    background-color: red;
+    height: 100%;
+    width: 50%;
+}
+#contenedor-grande{
+    background-color: #0000ff;
+}
+.contenedor-uno{
+    background-color: #00ff00;
+    width: 50%;
+    margin-left: 20%;
+}
+.contenedor-dos{
+    background-color: brown;
+    margin-left: 60%;
+    width: 30%;
+}
